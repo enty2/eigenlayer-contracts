@@ -69,7 +69,7 @@
     verbosity = 0
     # Enables the Foreign Function Interface (FFI) cheatcode. 
     # WARNING: This allows arbitrary programs to run on your computer, which poses security risks.
-    ffi = false
+    ffi = true
     # Contracts to include in gas reports. By default, all contracts are included.
     gas_reports = ["./src/contracts/**/*"]
     # Show test execution progress if set to true.
